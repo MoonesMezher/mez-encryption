@@ -1,0 +1,32 @@
+{
+  "name": "mez-encryption",
+  "version": "1.0.0",
+  "description": "Advanced JavaScript encryption library featuring hybrid Caesar Cryptogram, customizable Pigpen Cipher, and educational cryptography tools",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node ./test/test.js",
+    "demo": "node ./examples/demo.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "encryption",
+    "caesar-cipher",
+    "pigpen-cipher",
+    "cryptography",
+    "educational-crypto",
+    "hybrid-encryption",
+    "custom-ciphers",
+    "visual-cryptography",
+    "mez-encryption"
+  ],
+  "author": "Moones Mezher",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MoonesMezher/mez-encryption"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
